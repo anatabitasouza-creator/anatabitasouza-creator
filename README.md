@@ -1,16 +1,15 @@
-## Hi there 👋
+## Ana Tábita Araujo Ferreira de souza 
 
-<!--
-**anatabitasouza-creator/anatabitasouza-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante curiosa,sempre aprendendo e explorando o mundo da tecnologia com criatividade e bom humor.
 
-Here are some ideas to get you started:
+## tecnologia 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-
+-
+-
+-
+
+## contato
+
+- linkedin:(www.linkedin.com/in/ana-tábita-souza-94157b389)
+
